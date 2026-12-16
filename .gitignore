@@ -1,0 +1,17 @@
+# Raw and processed participant-level data
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Local R files and workspace data
+*.RData
+.Rhistory
+.Rproj.user/
+
+# Original backup script
+R/01_analysis_original_backup.R
+
+# Operating system files
+.DS_Store
+Thumbs.db
